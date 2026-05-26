@@ -1,4 +1,4 @@
-export const siteUrl = "https://YOUR_VERCEL_DOMAIN";
+export const siteUrl = "https://sergey-portfolio-xi.vercel.app";
 
 export const links = {
   github: "https://github.com/g-pale",
