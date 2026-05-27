@@ -15,4 +15,5 @@ export const repos = {
   dimatech: "https://github.com/g-pale/Dimatech",
   socialNetwork: "https://github.com/g-pale/Social-network-Django",
   istanbulGuide: "https://github.com/g-pale/TgBot-IstanbulGuide",
+  n8n: "https://github.com/g-pale/n8n",
 };
