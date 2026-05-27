@@ -2,8 +2,11 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import Reveal from "@/components/reveal";
 import { links } from "@/lib/links";
 import type { Content } from "@/lib/content";
+
+const CARD_STAGGER = 0.06;
 
 const cardHover =
   "transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-600 hover:shadow-lg hover:shadow-black/20";
@@ -128,12 +131,12 @@ export default function Portfolio({ t }: PortfolioProps) {
   return (
     <div className="mx-auto max-w-5xl px-6 py-16 md:px-8 md:py-24">
       <header className="mb-20 md:mb-28">
-        <div className="mb-6 pr-24">
+        <Reveal className="mb-6 pr-24">
           <p className="text-sm text-muted">{t.site.role}</p>
-        </div>
+        </Reveal>
 
         <div className="flex flex-col md:flex-row md:items-start md:justify-between md:gap-12">
-          <div className="order-2 md:order-1 md:min-w-0 md:flex-1">
+          <Reveal className="order-2 md:order-1 md:min-w-0 md:flex-1">
             <h1 className="text-4xl font-semibold tracking-tight md:text-6xl">
               {t.site.name}
             </h1>
@@ -156,110 +159,132 @@ export default function Portfolio({ t }: PortfolioProps) {
                 <Badge key={item}>{item}</Badge>
               ))}
             </div>
-          </div>
+          </Reveal>
 
-          <div className="order-1 mb-8 flex justify-center md:order-2 md:mb-0 md:justify-end">
+          <Reveal
+            className="order-1 mb-8 flex justify-center md:order-2 md:mb-0 md:justify-end"
+            delay={0.08}
+          >
             <HeroAvatar name={t.site.name} />
-          </div>
+          </Reveal>
         </div>
       </header>
 
       <section className="mb-20 md:mb-28" id="workflow">
-        <SectionHeading
-          title={t.sections.workflow.title}
-          subtitle={t.sections.workflow.subtitle}
-        />
-        <div className="grid gap-4 md:grid-cols-3">
-          {t.workflow.map((item) => (
+        <Reveal>
+          <SectionHeading
+            title={t.sections.workflow.title}
+            subtitle={t.sections.workflow.subtitle}
+          />
+        </Reveal>
+        <div className="grid items-stretch gap-4 md:grid-cols-3">
+          {t.workflow.map((item, index) => (
             <article
               key={item.title}
-              className={`rounded-xl border border-border bg-card p-6 ${cardHover}`}
+              className={`h-full rounded-xl border border-border bg-card p-6 ${cardHover}`}
             >
-              <h3 className="text-lg font-medium">{item.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted">
-                {item.description}
-              </p>
+              <Reveal delay={index * CARD_STAGGER}>
+                <h3 className="text-lg font-medium">{item.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted">
+                  {item.description}
+                </p>
+              </Reveal>
             </article>
           ))}
         </div>
       </section>
 
       <section className="mb-20 md:mb-28" id="work">
-        <SectionHeading
-          title={t.sections.work.title}
-          subtitle={t.sections.work.subtitle}
-        />
-        <div className="grid gap-4 sm:grid-cols-2">
-          {t.featuredWork.map((project) => (
+        <Reveal>
+          <SectionHeading
+            title={t.sections.work.title}
+            subtitle={t.sections.work.subtitle}
+          />
+        </Reveal>
+        <div className="grid items-stretch gap-4 sm:grid-cols-2">
+          {t.featuredWork.map((project, index) => (
             <ExternalLink
               key={project.title}
               href={project.href}
-              className={`group rounded-xl border border-border bg-card p-6 ${cardHover}`}
+              className={`group block h-full rounded-xl border border-border bg-card p-6 ${cardHover}`}
             >
-              <h3 className="text-lg font-medium group-hover:text-white">
-                {project.title}
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted">
-                {project.description}
-              </p>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {project.tags.map((tag) => (
-                  <Tag key={tag}>{tag}</Tag>
-                ))}
-              </div>
+              <Reveal delay={index * CARD_STAGGER}>
+                <h3 className="text-lg font-medium group-hover:text-white">
+                  {project.title}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted">
+                  {project.description}
+                </p>
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {project.tags.map((tag) => (
+                    <Tag key={tag}>{tag}</Tag>
+                  ))}
+                </div>
+              </Reveal>
             </ExternalLink>
           ))}
         </div>
       </section>
 
       <section className="mb-20 md:mb-28" id="private">
-        <SectionHeading
-          title={t.sections.private.title}
-          subtitle={t.sections.private.subtitle}
-        />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {t.privateWork.map((project) => (
+        <Reveal>
+          <SectionHeading
+            title={t.sections.private.title}
+            subtitle={t.sections.private.subtitle}
+          />
+        </Reveal>
+        <div className="grid items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {t.privateWork.map((project, index) => (
             <article
               key={project.title}
-              className={`rounded-xl border border-border bg-card p-6 ${cardHover}`}
+              className={`h-full rounded-xl border border-border bg-card p-6 ${cardHover}`}
             >
-              <div className="flex items-start justify-between gap-3">
-                <h3 className="text-lg font-medium">{project.title}</h3>
-                <span className="shrink-0 rounded-md border border-zinc-700 px-2 py-0.5 text-xs text-zinc-400">
-                  {t.sections.private.badge}
-                </span>
-              </div>
-              <p className="mt-3 text-sm leading-relaxed text-muted">
-                {project.description}
-              </p>
-              <p className="mt-4 text-xs text-zinc-500">
-                {t.sections.private.note}{" "}
-                <ExternalLink
-                  href={links.caseStudies}
-                  className="text-zinc-300 underline underline-offset-2"
-                >
-                  {t.sections.private.demoOnRequest}
-                </ExternalLink>
-              </p>
+              <Reveal delay={index * CARD_STAGGER}>
+                <div className="flex items-start justify-between gap-3">
+                  <h3 className="text-lg font-medium">{project.title}</h3>
+                  <span className="shrink-0 rounded-md border border-zinc-700 px-2 py-0.5 text-xs text-zinc-400">
+                    {t.sections.private.badge}
+                  </span>
+                </div>
+                <p className="mt-3 text-sm leading-relaxed text-muted">
+                  {project.description}
+                </p>
+                <p className="mt-4 text-xs text-zinc-500">
+                  {t.sections.private.note}{" "}
+                  <ExternalLink
+                    href={links.caseStudies}
+                    className="text-zinc-300 underline underline-offset-2"
+                  >
+                    {t.sections.private.demoOnRequest}
+                  </ExternalLink>
+                </p>
+              </Reveal>
             </article>
           ))}
         </div>
       </section>
 
       <section id="contact">
-        <SectionHeading
-          title={t.sections.contact.title}
-          subtitle={t.sections.contact.subtitle}
-        />
+        <Reveal>
+          <SectionHeading
+            title={t.sections.contact.title}
+            subtitle={t.sections.contact.subtitle}
+          />
+        </Reveal>
         <div className="flex flex-wrap gap-3">
-          {t.contacts.map((contact) => (
-            <ExternalLink
+          {t.contacts.map((contact, index) => (
+            <Reveal
               key={contact.label}
-              href={contact.href}
-              className="inline-flex items-center rounded-lg border border-border px-4 py-2 text-sm text-foreground transition-colors hover:border-zinc-600 hover:bg-card"
+              className="inline-block"
+              delay={index * CARD_STAGGER}
             >
-              {contact.label}
-            </ExternalLink>
+              <ExternalLink
+                href={contact.href}
+                className="inline-flex items-center rounded-lg border border-border px-4 py-2 text-sm text-foreground transition-colors hover:border-zinc-600 hover:bg-card"
+              >
+                {contact.label}
+              </ExternalLink>
+            </Reveal>
           ))}
         </div>
       </section>
