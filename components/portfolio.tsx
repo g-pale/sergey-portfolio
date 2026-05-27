@@ -17,6 +17,9 @@ const ctaPrimary =
 const ctaSecondary =
   "inline-flex items-center rounded-lg border border-border px-5 py-2.5 text-sm font-medium text-foreground transition-all duration-200 hover:scale-[1.02] hover:border-zinc-600 hover:shadow-[0_0_16px_rgba(255,255,255,0.06)] active:scale-[0.99]";
 
+const privateActionClass =
+  "inline-flex items-center rounded-md border border-border px-3 py-1.5 text-xs text-foreground transition-colors hover:border-zinc-600 hover:bg-zinc-800/50";
+
 const avatarClassName =
   "relative h-40 w-40 rounded-full border border-white/10 object-cover shadow-lg shadow-black/30 md:h-48 md:w-48";
 
@@ -237,9 +240,12 @@ export default function Portfolio({ t }: PortfolioProps) {
           {t.privateWork.map((project, index) => (
             <article
               key={project.title}
-              className={`h-full rounded-xl border border-border bg-card p-6 ${cardHover}`}
+              className={`flex h-full flex-col rounded-xl border border-border bg-card p-6 ${cardHover}`}
             >
-              <Reveal delay={index * CARD_STAGGER}>
+              <Reveal
+                className="flex h-full flex-col"
+                delay={index * CARD_STAGGER}
+              >
                 <div className="flex items-start justify-between gap-3">
                   <h3 className="text-lg font-medium">{project.title}</h3>
                   <span className="shrink-0 rounded-md border border-zinc-700 px-2 py-0.5 text-xs text-zinc-400">
@@ -249,15 +255,20 @@ export default function Portfolio({ t }: PortfolioProps) {
                 <p className="mt-3 text-sm leading-relaxed text-muted">
                   {project.description}
                 </p>
-                <p className="mt-4 text-xs text-zinc-500">
-                  {t.sections.private.note}{" "}
+                <div className="mt-auto flex flex-wrap gap-2 pt-4">
                   <ExternalLink
-                    href={links.caseStudies}
-                    className="text-zinc-300 underline underline-offset-2"
+                    href={project.href}
+                    className={privateActionClass}
+                  >
+                    {t.sections.private.readCaseStudy}
+                  </ExternalLink>
+                  <ExternalLink
+                    href={project.contactHref}
+                    className={privateActionClass}
                   >
                     {t.sections.private.demoOnRequest}
                   </ExternalLink>
-                </p>
+                </div>
               </Reveal>
             </article>
           ))}
