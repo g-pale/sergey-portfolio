@@ -144,11 +144,11 @@ export const content: Record<Lang, Content> = {
         tags: ["Telegram", "Bot"],
       },
       {
-        title: "n8n AI News Pipeline",
+        title: "n8n Self-hosted Infrastructure",
         description:
-          "Self-hosted n8n workflow: TechRadar official RSS → LLM translation/summarization → Telegram channel, with proxy/reverse-proxy setup for stable delivery.",
+          "Docker Compose setup for self-hosted n8n on Ubuntu: server deployment, local dev mode, SSH helpers, backup/update scripts, HTTPS with Caddy, and Telegram proxy/webhook notes.",
         href: repos.n8n,
-        tags: ["n8n", "LLM", "Automation"],
+        tags: ["n8n", "Docker", "DevOps"],
       },
     ],
     privateWork: [
@@ -282,11 +282,11 @@ export const content: Record<Lang, Content> = {
         tags: ["Telegram", "Bot"],
       },
       {
-        title: "n8n AI News Pipeline",
+        title: "n8n Self-hosted Infrastructure",
         description:
-          "Self-hosted n8n workflow: TechRadar RSS → LLM-перевод и саммари → Telegram-канал, с proxy/reverse-proxy для стабильной доставки.",
+          "Инфраструктурный репозиторий для self-hosted n8n на Ubuntu: Docker Compose, локальный запуск, деплой на VPS, SSH-скрипты, backup/update, HTTPS через Caddy и заметки по Telegram proxy/webhooks.",
         href: repos.n8n,
-        tags: ["n8n", "LLM", "Automation"],
+        tags: ["n8n", "Docker", "DevOps"],
       },
     ],
     privateWork: [
