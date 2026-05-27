@@ -273,7 +273,7 @@ export const content: Record<Lang, Content> = {
       {
         title: "n8n AI News Pipeline",
         description:
-          "Self-hosted n8n workflow: RSS TechRadar → LLM-перевод/саммаризация → Telegram-канал, с proxy/reverse-proxy для стабильной доставки.",
+          "Self-hosted n8n workflow: TechRadar RSS → LLM-перевод и саммари → Telegram-канал, с proxy/reverse-proxy для стабильной доставки.",
         href: repos.n8n,
         tags: ["n8n", "LLM", "Automation"],
       },
