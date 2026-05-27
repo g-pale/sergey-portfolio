@@ -10,6 +10,15 @@ export const links = {
   techRadar: "https://t.me/TechnoRadarAI",
 };
 
+export const caseStudyFiles = {
+  nonGrata:
+    "https://github.com/g-pale/case-studies/blob/main/NonGrata_AVB.md",
+  founderTable:
+    "https://github.com/g-pale/case-studies/blob/main/FounderTable_MVP.md",
+  founderThemeBot:
+    "https://github.com/g-pale/case-studies/blob/main/FounderThemeBot_MVP.md",
+};
+
 export const repos = {
   hhRu: "https://github.com/g-pale/HH.ru",
   dimatech: "https://github.com/g-pale/Dimatech",

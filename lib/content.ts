@@ -1,4 +1,4 @@
-import { links, repos, siteUrl } from "./links";
+import { caseStudyFiles, links, repos, siteUrl } from "./links";
 
 export type Lang = "en" | "ru";
 
@@ -23,7 +23,7 @@ export type Content = {
       title: string;
       subtitle: string;
       badge: string;
-      note: string;
+      readCaseStudy: string;
       demoOnRequest: string;
     };
     contact: { title: string; subtitle: string };
@@ -35,7 +35,12 @@ export type Content = {
     href: string;
     tags: string[];
   }[];
-  privateWork: { title: string; description: string }[];
+  privateWork: {
+    title: string;
+    description: string;
+    href: string;
+    contactHref: string;
+  }[];
   contacts: { label: string; href: string }[];
 };
 
@@ -76,8 +81,8 @@ export const content: Record<Lang, Content> = {
         subtitle:
           "Selected client and founder projects — demos available on request.",
         badge: "Private",
-        note: "Private repo —",
-        demoOnRequest: "demo on request",
+        readCaseStudy: "Read case study",
+        demoOnRequest: "Demo on request",
       },
       contact: {
         title: "Contacts",
@@ -151,16 +156,22 @@ export const content: Record<Lang, Content> = {
         title: "NonGrata",
         description:
           "KYC/Compliance risk screening with parsers and data ingestion (private/NDA).",
+        href: caseStudyFiles.nonGrata,
+        contactHref: links.telegram,
       },
       {
         title: "Founder Table",
         description:
           "Founder networking product — landing, onboarding flows, and backend automation.",
+        href: caseStudyFiles.founderTable,
+        contactHref: links.telegram,
       },
       {
         title: "FounderThemeBot",
         description:
           "Non-anonymous voting workaround for Telegram channels (private client repo).",
+        href: caseStudyFiles.founderThemeBot,
+        contactHref: links.telegram,
       },
     ],
     contacts: [
@@ -208,8 +219,8 @@ export const content: Record<Lang, Content> = {
         subtitle:
           "Клиентские и founder-проекты — демо по запросу.",
         badge: "Private",
-        note: "Private repo —",
-        demoOnRequest: "демо по запросу",
+        readCaseStudy: "Открыть кейс",
+        demoOnRequest: "Демо по запросу",
       },
       contact: {
         title: "Контакты",
@@ -283,16 +294,22 @@ export const content: Record<Lang, Content> = {
         title: "NonGrata",
         description:
           "KYC/Compliance risk screening, парсеры и data ingestion (private/NDA).",
+        href: caseStudyFiles.nonGrata,
+        contactHref: links.telegram,
       },
       {
         title: "Founder Table",
         description:
           "Founder networking — лендинг, onboarding и backend-автоматизация.",
+        href: caseStudyFiles.founderTable,
+        contactHref: links.telegram,
       },
       {
         title: "FounderThemeBot",
         description:
           "Обход неанонимного голосования в Telegram-каналах (private client repo).",
+        href: caseStudyFiles.founderThemeBot,
+        contactHref: links.telegram,
       },
     ],
     contacts: [
