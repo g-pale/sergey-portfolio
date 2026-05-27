@@ -60,7 +60,7 @@ export const content: Record<Lang, Content> = {
     cta: {
       github: "GitHub",
       caseStudies: "Case Studies",
-      contact: "Contact",
+      contact: "Telegram",
     },
     sections: {
       workflow: {
@@ -120,9 +120,9 @@ export const content: Record<Lang, Content> = {
       {
         title: "Dimatech",
         description:
-          "Backend service for technical workflows — APIs, data processing, and integration layer.",
+          "Async REST API demo with accounts/payments domain logic, validation, persistence and integration-ready endpoints.",
         href: repos.dimatech,
-        tags: ["Backend", "API"],
+        tags: ["FastAPI", "REST", "Postgres"],
       },
       {
         title: "Social-network-Django",
@@ -137,6 +137,13 @@ export const content: Record<Lang, Content> = {
           "Telegram guide bot for Istanbul — curated tips, routes, and on-demand content.",
         href: repos.istanbulGuide,
         tags: ["Telegram", "Bot"],
+      },
+      {
+        title: "n8n AI News Pipeline",
+        description:
+          "Self-hosted n8n workflow: TechRadar official RSS → LLM translation/summarization → Telegram channel, with proxy/reverse-proxy setup for stable delivery.",
+        href: repos.n8n,
+        tags: ["n8n", "LLM", "Automation"],
       },
     ],
     privateWork: [
@@ -185,7 +192,7 @@ export const content: Record<Lang, Content> = {
     cta: {
       github: "GitHub",
       caseStudies: "Case Studies",
-      contact: "Связаться",
+      contact: "Написать в Telegram",
     },
     sections: {
       workflow: {
@@ -245,9 +252,9 @@ export const content: Record<Lang, Content> = {
       {
         title: "Dimatech",
         description:
-          "Backend-сервис для технических workflow — API, обработка данных и интеграции.",
+          "Async REST API demo: домен accounts/payments, валидация, persistence и integration-ready endpoints.",
         href: repos.dimatech,
-        tags: ["Backend", "API"],
+        tags: ["FastAPI", "REST", "Postgres"],
       },
       {
         title: "Social-network-Django",
@@ -262,6 +269,13 @@ export const content: Record<Lang, Content> = {
           "Telegram-гид по Стамбулу — подборки, маршруты и контент по запросу.",
         href: repos.istanbulGuide,
         tags: ["Telegram", "Bot"],
+      },
+      {
+        title: "n8n AI News Pipeline",
+        description:
+          "Self-hosted n8n workflow: RSS TechRadar → LLM-перевод/саммаризация → Telegram-канал, с proxy/reverse-proxy для стабильной доставки.",
+        href: repos.n8n,
+        tags: ["n8n", "LLM", "Automation"],
       },
     ],
     privateWork: [
