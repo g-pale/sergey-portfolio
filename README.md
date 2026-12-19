@@ -13,19 +13,23 @@ Open [http://localhost:3000](http://localhost:3000).
 
 Run from this directory (`sergey-portfolio/`), not a nested copy.
 
+Live: [sergey-portfolio-xi.vercel.app](https://sergey-portfolio-xi.vercel.app). `siteUrl` in `lib/links.ts` already points there.
+
 ## Content & links
 
 | File | Purpose |
 |------|---------|
 | `lib/content.ts` | All copy (`content.en` / `content.ru`) |
-| `lib/links.ts` | URLs, repo links, `siteUrl` for SEO |
-| `public/avatar.png` | Hero photo (optional; auto-used when present, else `avatar.svg` placeholder) |
+| `lib/links.ts` | URLs, repo links, case-study files, `siteUrl` |
+| `public/avatar.png` | Hero photo (lowercase filename; required on Vercel) |
 
-## Before deploy (Vercel)
+Public repositories: 4 cards (Dimatech, Social-network-Django, n8n, GuidIstanbul). Engineering case studies: 7 cards, each linking to its own file in `caseStudyFiles`. Hero still links to the case-studies repo.
 
-1. Set `siteUrl` in `lib/links.ts` to your Vercel domain (replace `https://YOUR_VERCEL_DOMAIN`).
-2. Add `public/avatar.png` (square, ≥384×384) to replace the SS placeholder — detected automatically.
-3. `npm run build` — should pass locally.
+## Before the next deploy
+
+1. Edit copy in `lib/content.ts` and URLs in `lib/links.ts`.
+2. Keep `public/avatar.png` lowercase.
+3. `npm run lint && npm run build` locally.
 
 ## Mobile dev testing (optional, dev only)
 
