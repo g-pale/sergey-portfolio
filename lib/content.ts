@@ -50,14 +50,14 @@ export const content: Record<Lang, Content> = {
       name: "Sergey Saburkin",
       role: "AI-first Python Backend Developer",
       tagline:
-        "I build reliable backend systems and Telegram bots with an AI-accelerated workflow — from architecture to production.",
+        "I build backend services, APIs, Telegram bots, and automation systems with a focus on reliability, testing, and maintainability.",
       description:
-        "Portfolio of Sergey Saburkin — AI-first Python backend developer specializing in FastAPI, Django, Telegram bots, and production-ready APIs.",
+        "Portfolio of Sergey Saburkin — AI-first Python Backend Developer focused on backend services, API integrations, Telegram bots, and AI automation.",
       url: siteUrl,
     },
     techStack: [
       "FastAPI/Django",
-      "Postgres",
+      "PostgreSQL",
       "Docker/Linux",
       "Telegram Bots",
       "n8n",
@@ -69,107 +69,122 @@ export const content: Record<Lang, Content> = {
     },
     sections: {
       workflow: {
-        title: "AI-first workflow",
-        subtitle: "How I ship faster without cutting corners on quality.",
+        title: "AI-assisted engineering",
+        subtitle:
+          "AI tools support development, while engineering decisions, verification, and responsibility remain mine.",
       },
       work: {
-        title: "Featured work",
-        subtitle: "Open-source projects and public repositories.",
+        title: "Public repositories",
+        subtitle: "Selected code samples and infrastructure projects.",
       },
       private: {
-        title: "Private work",
+        title: "Engineering case studies",
         subtitle:
-          "Selected client and founder projects — demos available on request.",
-        badge: "Private",
+          "Public-safe descriptions of team projects, independent developments, and client MVPs.",
+        badge: "Private source",
         readCaseStudy: "Read case study",
-        demoOnRequest: "Demo on request",
+        demoOnRequest: "Discuss project",
       },
       contact: {
         title: "Contacts",
         subtitle:
-          "Open to backend roles, bot projects, and technical collaborations.",
+          "Open to junior and internship opportunities in Python backend development, API integrations, and AI automation.",
       },
     },
     workflow: [
       {
-        title: "Cursor + Claude Code",
+        title: "Cursor / Claude Code",
         description:
-          "Primary development loop: rapid implementation, refactors, and test scaffolding inside the IDE.",
+          "Implementation, refactoring, task decomposition, and testing within a structured development workflow.",
       },
       {
         title: "Codex review",
         description:
-          "Second-pass code review for edge cases, security, and maintainability before merge.",
+          "Code review focused on edge cases, security, and maintainability.",
       },
       {
-        title: "ChatGPT / Gemini validation",
+        title: "ChatGPT / Gemini",
         description:
-          "Cross-model checks for API design, docs clarity, and alternative approaches.",
+          "Research, architectural validation, documentation, and evaluation of alternative approaches.",
       },
     ],
     featuredWork: [
       {
-        title: "Case Studies",
-        description:
-          "Structured write-ups of backend and bot projects — architecture, trade-offs, and outcomes.",
-        href: links.caseStudies,
-        tags: ["Documentation", "Backend"],
-      },
-      {
-        title: "HH.ru Bot",
-        description:
-          "Scheduled resume lift on HH.ru — automated promotion runs on a VPS with systemd.",
-        href: repos.hhRu,
-        tags: ["VPS", "systemd"],
-      },
-      {
         title: "Dimatech",
         description:
-          "Async REST API demo with accounts/payments domain logic, validation, persistence and integration-ready endpoints.",
+          "Asynchronous REST API demo for accounts and payments, with validation, persistence, and database migrations.",
         href: repos.dimatech,
-        tags: ["FastAPI", "REST", "Postgres"],
+        tags: ["Python", "Sanic", "PostgreSQL"],
       },
       {
         title: "Social-network-Django",
         description:
-          "Django-based social network with auth, posts, and user interactions.",
+          "Educational Django project featuring authentication, posts, messaging, and user interactions.",
         href: repos.socialNetwork,
-        tags: ["Django", "Postgres"],
-      },
-      {
-        title: "IstanbulGuide",
-        description:
-          "Telegram guide bot for Istanbul — curated tips, routes, and on-demand content.",
-        href: repos.istanbulGuide,
-        tags: ["Telegram", "Bot"],
+        tags: ["Django", "PostgreSQL", "Redis"],
       },
       {
         title: "n8n Self-hosted Infrastructure",
         description:
-          "Docker Compose setup for self-hosted n8n on Ubuntu: server deployment, local dev mode, SSH helpers, backup/update scripts, HTTPS with Caddy, and Telegram proxy/webhook notes.",
+          "Docker-based n8n infrastructure with deployment, backup, update scripts, and HTTPS configuration.",
         href: repos.n8n,
-        tags: ["n8n", "Docker", "DevOps"],
+        tags: ["n8n", "Docker", "Linux"],
+      },
+      {
+        title: "GuidIstanbul",
+        description:
+          "Telegram travel guide for Istanbul with routes, recommendations, and external API integrations.",
+        href: repos.istanbulGuide,
+        tags: ["Python", "Telegram", "APIs"],
       },
     ],
     privateWork: [
       {
         title: "NonGrata",
         description:
-          "KYC/Compliance risk screening with parsers and data ingestion (private/NDA).",
+          "Operational KYC/compliance platform. Backend data ingestion, idempotent imports, PostgreSQL search, authentication, and backend team coordination.",
         href: caseStudyFiles.nonGrata,
         contactHref: links.telegram,
       },
       {
-        title: "Founder Table",
+        title: "VPN IP Rotation",
         description:
-          "Founder networking product — landing, onboarding flows, and backend automation.",
+          "Python backend for safe DNS updates, preflight, dry-run, and rollback. 450+ automated tests passed locally; automated HTTP Apply remains disabled.",
+        href: caseStudyFiles.vpnIpRotation,
+        contactHref: links.telegram,
+      },
+      {
+        title: "Cinema Facts",
+        description:
+          "Production AI content automation with separate research and publishing workflows, evidence validation, and human editorial approval.",
+        href: caseStudyFiles.cinemaFacts,
+        contactHref: links.telegram,
+      },
+      {
+        title: "TechnoRadarAI",
+        description:
+          "Production news automation using RSS, LLM-based translation and summarization, deduplication, and Telegram publishing.",
+        href: caseStudyFiles.technoRadarAI,
+        contactHref: links.telegram,
+      },
+      {
+        title: "Baybou",
+        description:
+          "Multi-tenant loyalty platform MVP in development, with tenant isolation, database migrations, CI, integration tests, and an initial customer PWA.",
+        href: caseStudyFiles.baybou,
+        contactHref: links.telegram,
+      },
+      {
+        title: "The Founder Table",
+        description:
+          "Client MVP combining a landing page and Telegram bot for applications, moderation, messaging, and Google Sheets integration.",
         href: caseStudyFiles.founderTable,
         contactHref: links.telegram,
       },
       {
         title: "FounderThemeBot",
         description:
-          "Non-anonymous voting workaround for Telegram channels (private client repo).",
+          "Client Telegram voting MVP with persistent vote records, results tracking, and CSV export.",
         href: caseStudyFiles.founderThemeBot,
         contactHref: links.telegram,
       },
@@ -180,7 +195,7 @@ export const content: Record<Lang, Content> = {
       { label: "Habr", href: links.habr },
       { label: "Telegram", href: links.telegram },
       { label: "Tilda", href: links.tilda },
-      { label: "TechRadar AI", href: links.techRadar },
+      { label: "TechnoRadarAI", href: links.techRadar },
     ],
   },
   ru: {
@@ -188,14 +203,14 @@ export const content: Record<Lang, Content> = {
       name: "Сабуркин Сергей",
       role: "Python backend-разработчик с AI-подходом",
       tagline:
-        "Строю надёжные backend-системы и Telegram-ботов с AI-ускоренным workflow — от архитектуры до продакшена.",
+        "Разрабатываю backend-сервисы, API, Telegram-ботов и системы автоматизации с акцентом на надёжность, тестирование и поддерживаемость.",
       description:
-        "Портфолио Сергея Сабуркина — Python backend-разработчик с AI-подходом: FastAPI, Django, Telegram-боты и production-ready API.",
+        "Портфолио Сергея Сабуркина — Python backend-разработчика с AI-подходом, специализирующегося на backend-сервисах, API-интеграциях, Telegram-ботах и автоматизации.",
       url: siteUrl,
     },
     techStack: [
       "FastAPI/Django",
-      "Postgres",
+      "PostgreSQL",
       "Docker/Linux",
       "Telegram Bots",
       "n8n",
@@ -207,107 +222,122 @@ export const content: Record<Lang, Content> = {
     },
     sections: {
       workflow: {
-        title: "AI-first workflow",
-        subtitle: "Как ускорять разработку без компромиссов по качеству.",
+        title: "AI в инженерной разработке",
+        subtitle:
+          "AI-инструменты помогают в разработке, но инженерные решения, проверка и ответственность за результат остаются за мной.",
       },
       work: {
-        title: "Избранные проекты",
-        subtitle: "Open-source и публичные репозитории.",
+        title: "Публичные репозитории",
+        subtitle: "Примеры кода и инфраструктурные проекты.",
       },
       private: {
-        title: "Закрытые проекты",
+        title: "Инженерные кейсы",
         subtitle:
-          "Клиентские и founder-проекты — демо по запросу.",
-        badge: "Private",
+          "Описания командных, самостоятельных и клиентских проектов без раскрытия закрытого кода.",
+        badge: "Закрытый код",
         readCaseStudy: "Открыть кейс",
-        demoOnRequest: "Демо по запросу",
+        demoOnRequest: "Обсудить проект",
       },
       contact: {
         title: "Контакты",
         subtitle:
-          "Открыт к backend-ролям, bot-проектам и техническим коллаборациям.",
+          "Открыт к junior-позициям и стажировкам в Python backend, API-интеграциях и AI-автоматизации.",
       },
     },
     workflow: [
       {
-        title: "Cursor + Claude Code",
+        title: "Cursor / Claude Code",
         description:
-          "Основной цикл разработки: быстрая реализация, рефакторинг и тесты прямо в IDE.",
+          "Реализация, рефакторинг, декомпозиция задач и тестирование в рамках структурированного процесса разработки.",
       },
       {
         title: "Codex review",
         description:
-          "Второй проход по коду: edge cases, безопасность и поддерживаемость перед merge.",
+          "Проверка кода с акцентом на граничные случаи, безопасность и поддерживаемость.",
       },
       {
-        title: "ChatGPT / Gemini validation",
+        title: "ChatGPT / Gemini",
         description:
-          "Кросс-модельная проверка API-дизайна, документации и альтернативных решений.",
+          "Исследование, проверка архитектурных решений, документация и оценка альтернативных подходов.",
       },
     ],
     featuredWork: [
       {
-        title: "Case Studies",
-        description:
-          "Структурированные разборы backend- и bot-проектов — архитектура, trade-offs и результаты.",
-        href: links.caseStudies,
-        tags: ["Documentation", "Backend"],
-      },
-      {
-        title: "HH.ru Bot",
-        description:
-          "Поднятие резюме на HH.ru по расписанию — автоматизация на VPS с systemd.",
-        href: repos.hhRu,
-        tags: ["VPS", "systemd"],
-      },
-      {
         title: "Dimatech",
         description:
-          "Async REST API demo: домен accounts/payments, валидация, persistence и integration-ready endpoints.",
+          "Демонстрационный асинхронный REST API для работы со счетами и платежами, с валидацией и миграциями БД.",
         href: repos.dimatech,
-        tags: ["FastAPI", "REST", "Postgres"],
+        tags: ["Python", "Sanic", "PostgreSQL"],
       },
       {
         title: "Social-network-Django",
         description:
-          "Социальная сеть на Django — авторизация, посты и взаимодействие пользователей.",
+          "Учебный Django-проект с аутентификацией, публикациями, сообщениями и взаимодействием пользователей.",
         href: repos.socialNetwork,
-        tags: ["Django", "Postgres"],
-      },
-      {
-        title: "IstanbulGuide",
-        description:
-          "Telegram-гид по Стамбулу — подборки, маршруты и контент по запросу.",
-        href: repos.istanbulGuide,
-        tags: ["Telegram", "Bot"],
+        tags: ["Django", "PostgreSQL", "Redis"],
       },
       {
         title: "n8n Self-hosted Infrastructure",
         description:
-          "Инфраструктурный репозиторий для self-hosted n8n на Ubuntu: Docker Compose, локальный запуск, деплой на VPS, SSH-скрипты, backup/update, HTTPS через Caddy и заметки по Telegram proxy/webhooks.",
+          "Инфраструктура self-hosted n8n на Docker: развёртывание, резервное копирование, обновления и HTTPS.",
         href: repos.n8n,
-        tags: ["n8n", "Docker", "DevOps"],
+        tags: ["n8n", "Docker", "Linux"],
+      },
+      {
+        title: "GuidIstanbul",
+        description:
+          "Telegram-гид по Стамбулу с маршрутами, рекомендациями и интеграциями внешних API.",
+        href: repos.istanbulGuide,
+        tags: ["Python", "Telegram", "APIs"],
       },
     ],
     privateWork: [
       {
         title: "NonGrata",
         description:
-          "KYC/Compliance risk screening, парсеры и data ingestion (private/NDA).",
+          "Действующая KYC/compliance-платформа. Загрузка данных, идемпотентный импорт, поиск в PostgreSQL, аутентификация и координация backend-команды.",
         href: caseStudyFiles.nonGrata,
         contactHref: links.telegram,
       },
       {
-        title: "Founder Table",
+        title: "VPN IP Rotation",
         description:
-          "Founder networking — лендинг, onboarding и backend-автоматизация.",
+          "Python backend для безопасного обновления DNS, dry-run и rollback. Локально пройдено 450+ автотестов; автоматический HTTP Apply отключён.",
+        href: caseStudyFiles.vpnIpRotation,
+        contactHref: links.telegram,
+      },
+      {
+        title: "Cinema Facts",
+        description:
+          "Production-система AI-автоматизации контента с отдельными workflow исследования и публикации, проверкой доказательств по источникам и редакторским согласованием.",
+        href: caseStudyFiles.cinemaFacts,
+        contactHref: links.telegram,
+      },
+      {
+        title: "TechnoRadarAI",
+        description:
+          "Production-автоматизация новостей: RSS, LLM-перевод и краткие выжимки, предотвращение повторов и публикация в Telegram.",
+        href: caseStudyFiles.technoRadarAI,
+        contactHref: links.telegram,
+      },
+      {
+        title: "Baybou",
+        description:
+          "MVP платформы лояльности в разработке: multi-tenant архитектура, изоляция данных, миграции БД, CI, интеграционные тесты и базовое клиентское PWA.",
+        href: caseStudyFiles.baybou,
+        contactHref: links.telegram,
+      },
+      {
+        title: "The Founder Table",
+        description:
+          "Клиентский MVP: лендинг и Telegram-бот для обработки заявок, модерации, уведомлений и интеграции с Google Sheets.",
         href: caseStudyFiles.founderTable,
         contactHref: links.telegram,
       },
       {
         title: "FounderThemeBot",
         description:
-          "Обход неанонимного голосования в Telegram-каналах (private client repo).",
+          "Клиентский MVP Telegram-бота для голосований с сохранением голосов, подсчётом результатов и экспортом CSV.",
         href: caseStudyFiles.founderThemeBot,
         contactHref: links.telegram,
       },
@@ -318,7 +348,7 @@ export const content: Record<Lang, Content> = {
       { label: "Habr", href: links.habr },
       { label: "Telegram", href: links.telegram },
       { label: "Tilda", href: links.tilda },
-      { label: "TechRadar AI", href: links.techRadar },
+      { label: "TechnoRadarAI", href: links.techRadar },
     ],
   },
 };

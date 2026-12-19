@@ -10,13 +10,16 @@ export const links = {
   techRadar: "https://t.me/TechnoRadarAI",
 };
 
+const caseStudyBase = "https://github.com/g-pale/case-studies/blob/main/";
+
 export const caseStudyFiles = {
-  nonGrata:
-    "https://github.com/g-pale/case-studies/blob/main/NonGrata_AVB.md",
-  founderTable:
-    "https://github.com/g-pale/case-studies/blob/main/FounderTable_MVP.md",
-  founderThemeBot:
-    "https://github.com/g-pale/case-studies/blob/main/FounderThemeBot_MVP.md",
+  nonGrata: `${caseStudyBase}NonGrata_AVB.md`,
+  vpnIpRotation: `${caseStudyBase}VPN_IP_Rotation.md`,
+  cinemaFacts: `${caseStudyBase}Cinema_Facts.md`,
+  technoRadarAI: `${caseStudyBase}n8n_TechnoRadarAI.md`,
+  baybou: `${caseStudyBase}Baybou_MVP.md`,
+  founderTable: `${caseStudyBase}FounderTable_MVP.md`,
+  founderThemeBot: `${caseStudyBase}FounderThemeBot_MVP.md`,
 };
 
 export const repos = {
